@@ -2,7 +2,7 @@
 
 A touch-friendly 2D falling-sand physics & element alchemy sandbox. Draw with your finger or mouse, mix 20+ elements, and discover chemical reactions.
 
-**Live:** https://petelarper.github.io/Mash/
+**Live:** https://petelarper.github.io/mash/
 
 ## Features
 
@@ -35,4 +35,4 @@ npm run test:e2e   # headless Chromium check (mobile + desktop): FPS + zero cons
 `.github/workflows/deploy.yml` runs the tests, builds, and deploys `dist/` to GitHub Pages on every push to `main`.
 One-time setup: in the repository's **Settings → Pages**, set **Source** to **GitHub Actions**.
 
-The Vite `base` defaults to `/mash/`; the workflow sets `VITE_BASE` to `/<repository name>/` so asset paths match the Pages URL exactly (Pages paths are case-sensitive).
+The Vite `base` is `/mash/`; the workflow sets `VITE_BASE` to `/<repository name>/` so asset paths always match the Pages URL (Pages paths are case-sensitive).

@@ -1,0 +1,26 @@
+import type { ReactionDef } from './types';
+
+export const REACTIONS: ReactionDef[] = [
+  { id: 'lava+water', name: 'Obsidian Forge', description: 'Lava + Water → Stone + Steam' },
+  { id: 'fire+sand', name: 'Glassblower', description: 'Fire/Heat + Sand → Glass' },
+  { id: 'water+seed', name: 'Green Thumb', description: 'Water + Seed → growing Plant' },
+  { id: 'acid+stone', name: 'Corrosion', description: 'Acid + Stone → fumes' },
+  { id: 'acid+wood', name: 'Wood Rot', description: 'Acid + Wood → fumes' },
+  { id: 'acid+plant', name: 'Herbicide', description: 'Acid + Plant → nothing left' },
+  { id: 'radiation+methane', name: 'Fallout Flash', description: 'Uranium radiation + Methane → Explosion' },
+  { id: 'nitrogen+water', name: 'Flash Freeze', description: 'Liquid N₂ + Water → Ice' },
+  { id: 'nitrogen+lava', name: 'Cryo Quench', description: 'Liquid N₂ + Lava → Stone' },
+  { id: 'fire+gunpowder', name: 'Kaboom', description: 'Fire + Gunpowder → Explosion' },
+  { id: 'fire+c4', name: 'Demolition', description: 'Fire + C4 → Massive Explosion' },
+  { id: 'fire+wood', name: 'Campfire', description: 'Fire + Wood → Fire + Smoke' },
+  { id: 'fire+oil', name: 'Grease Fire', description: 'Fire + Oil → Inferno' },
+  { id: 'fire+methane', name: 'Gas Leak', description: 'Fire + Methane → Fireball' },
+  { id: 'fire+plant', name: 'Wildfire', description: 'Fire + Plant → Fire' },
+  { id: 'water+fire', name: 'Extinguisher', description: 'Water + Fire → Steam' },
+  { id: 'heat+ice', name: 'Thaw', description: 'Heat + Ice → Water' },
+  { id: 'heat+water', name: 'Boiling Point', description: 'Heat + Water → Steam' },
+  { id: 'steam+cold', name: 'Rainmaker', description: 'Steam + Cold → Water' },
+  { id: 'heat+stone', name: 'Magma Genesis', description: 'Extreme Heat + Stone → Lava' },
+  { id: 'plasma+anything', name: 'Plasma Torch', description: 'Plasma + Matter → Ignition & Meltdown' },
+  { id: 'blackhole', name: 'Event Horizon', description: 'Black Hole + Anything → Nothing' },
+];
